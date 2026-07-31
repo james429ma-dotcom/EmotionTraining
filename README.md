@@ -1,4 +1,6 @@
 # EmotionTraining
+demo video:
+https://drive.google.com/file/d/1yTXwDlL7xVRZ__IMqYU-eIglY7fiQwlP/view?usp=sharing\
 
 A real-time facial emotion recognition system built with **PyTorch**, **OpenCV**, and **Flask**. The project includes both a training pipeline for creating an emotion classification model and a web server that performs live emotion detection from a webcam.
 
